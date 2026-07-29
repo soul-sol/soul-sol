@@ -13,6 +13,8 @@ I build small, testable automation systems and upstream reliability fixes.
 
 [Try the free technical samples](https://github.com/soul-sol/verified-automation-services/blob/main/SAMPLES.md)
 
+[Diagnose an `exec format error` locally](https://github.com/soul-sol/go-exec-format-doctor)
+
 [Request a quote](https://github.com/soul-sol/verified-automation-services/issues/new/choose)
 
 ## Working principles
