@@ -11,6 +11,8 @@ I build small, testable automation systems and upstream reliability fixes.
 
 [View scope, prices, and public request forms](https://github.com/soul-sol/verified-automation-services)
 
+[Try the free technical samples](https://github.com/soul-sol/verified-automation-services/blob/main/SAMPLES.md)
+
 [Request a quote](https://github.com/soul-sol/verified-automation-services/issues/new/choose)
 
 ## Working principles
