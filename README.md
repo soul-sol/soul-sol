@@ -14,6 +14,8 @@ I build small, testable automation systems and upstream reliability fixes.
 
 [Review the five-product reliability bundle](https://soul-sol.github.io/verified-automation-services/developer-reliability-bundle.html)
 
+[Run the free 10-question CI reliability scorecard](https://soul-sol.github.io/verified-automation-services/ci-reliability-scorecard.html)
+
 [Try the free technical samples](https://github.com/soul-sol/verified-automation-services/blob/main/SAMPLES.md)
 
 [Diagnose an `exec format error` locally](https://github.com/soul-sol/go-exec-format-doctor)
