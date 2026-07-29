@@ -1,0 +1,31 @@
+# soul-sol
+
+I build small, testable automation systems and upstream reliability fixes.
+
+## Fixed-scope services
+
+- Spreadsheet structure audit — from KRW 49,000
+- GitHub Actions CI diagnosis — from KRW 79,000
+- AI agent skill and evaluation harness — from KRW 99,000
+- Technical starter kits — from USD 9
+
+[View scope, prices, and public request forms](https://github.com/soul-sol/verified-automation-services)
+
+[Request a quote](https://github.com/soul-sol/verified-automation-services/issues/new/choose)
+
+## Working principles
+
+- reproduce before changing code;
+- define acceptance cases before automation;
+- separate code defects from account, legal, billing, and external-service gates;
+- keep customer secrets and private data out of public issues;
+- report verification evidence and known limitations.
+
+## Public work
+
+My public contributions cover C, C++, Go, shell, GitHub Actions, parser
+hardening, integer-boundary handling, resource lifetime, and
+cross-architecture verification.
+
+Open pull requests demonstrate implementation work. They are not represented
+as accepted rewards, customer outcomes, or earned revenue.
