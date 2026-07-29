@@ -8,8 +8,11 @@ I build small, testable automation systems and upstream reliability fixes.
 - GitHub Actions CI diagnosis — from KRW 79,000
 - AI agent skill and evaluation harness — from KRW 99,000
 - Technical starter kits — from USD 9
+- Developer Reliability Bundle — USD 49
 
 [View scope, prices, and public request forms](https://github.com/soul-sol/verified-automation-services)
+
+[Review the five-product reliability bundle](https://soul-sol.github.io/verified-automation-services/developer-reliability-bundle.html)
 
 [Try the free technical samples](https://github.com/soul-sol/verified-automation-services/blob/main/SAMPLES.md)
 
