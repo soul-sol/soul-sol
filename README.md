@@ -7,7 +7,7 @@ I build small, testable automation systems and upstream reliability fixes.
 - Spreadsheet structure audit — from KRW 49,000
 - GitHub Actions CI diagnosis — from KRW 79,000
 - AI agent skill and evaluation harness — from KRW 99,000
-- Technical starter kits — from USD 9
+- Technical starter kits — from USD 39
 - Developer Reliability Bundle — USD 49
 
 [View scope, prices, and public request forms](https://github.com/soul-sol/verified-automation-services)
