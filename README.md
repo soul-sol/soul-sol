@@ -1,42 +1,23 @@
 # soul-sol
 
-I build small, testable automation systems and upstream reliability fixes.
+I build small command-line and API tools for developers who run AI coding agents,
+and I send reliability fixes upstream to C/C++ and Python projects.
 
-## Fixed-scope services
+## Tools
 
-- Spreadsheet structure audit — from KRW 49,000
-- GitHub Actions CI diagnosis — from KRW 79,000
-- AI agent skill and evaluation harness — from KRW 99,000
-- Technical starter kits — from USD 39
-- Developer Reliability Bundle — USD 49
+- [agent-watch](https://github.com/soul-sol/agent-watch) — detects when background Claude Code or Codex CLI jobs finish, fail, or stall.
+- [go-exec-format-doctor](https://github.com/soul-sol/go-exec-format-doctor) — diagnoses `exec format error` and architecture mismatches locally.
+- [claude-md-patterns](https://github.com/soul-sol/claude-md-patterns) — CLAUDE.md / AGENTS.md rules written so they can be tested.
+- [xlsx-inspector-api](https://github.com/soul-sol/xlsx-inspector-api), [domain-info-api](https://github.com/soul-sol/domain-info-api) — small self-hostable FastAPI services.
 
-[View scope, prices, and public request forms](https://github.com/soul-sol/verified-automation-services)
+## Upstream fixes
 
-[Review the five-product reliability bundle](https://soul-sol.github.io/verified-automation-services/developer-reliability-bundle.html)
+- Merged: [libzip](https://github.com/nih-at/libzip/pulls?q=is%3Apr+author%3Asoul-sol), [web2py](https://github.com/web2py/web2py/pulls?q=is%3Apr+author%3Asoul-sol)
+- In review: libpng, ogg, protobuf, libjxl, liburing
 
-[Run the free spreadsheet integrity scorecard](https://soul-sol.github.io/verified-automation-services/spreadsheet-integrity-scorecard.html)
+## How I work
 
-[Run the free 10-question CI reliability scorecard](https://soul-sol.github.io/verified-automation-services/ci-reliability-scorecard.html)
+Reproduce before changing code, write acceptance cases before automation, and report
+what was verified and what was not.
 
-[Try the free technical samples](https://github.com/soul-sol/verified-automation-services/blob/main/SAMPLES.md)
-
-[Diagnose an `exec format error` locally](https://github.com/soul-sol/go-exec-format-doctor)
-
-[Request a quote](https://github.com/soul-sol/verified-automation-services/issues/new/choose)
-
-## Working principles
-
-- reproduce before changing code;
-- define acceptance cases before automation;
-- separate code defects from account, legal, billing, and external-service gates;
-- keep customer secrets and private data out of public issues;
-- report verification evidence and known limitations.
-
-## Public work
-
-My public contributions cover C, C++, Go, shell, GitHub Actions, parser
-hardening, integer-boundary handling, resource lifetime, and
-cross-architecture verification.
-
-Open pull requests demonstrate implementation work. They are not represented
-as accepted rewards, customer outcomes, or earned revenue.
+Fixed-scope paid work: [verified-automation-services](https://github.com/soul-sol/verified-automation-services)
